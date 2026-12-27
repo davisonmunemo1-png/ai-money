@@ -1,0 +1,41 @@
+/* Generated using AppDeploy UI skill */
+:root { --green: #5ce7b5; --muted: #9bb0c1; --border: #2a4051; }
+main { background: radial-gradient(ellipse at 85% 4%,#1c3745 0%,transparent 36%),radial-gradient(ellipse at 15% 85%,#152e35 0%,transparent 38%),#0a1520; }
+.sidebar { background: linear-gradient(165deg,#142733,#0b1924 65%); }
+header { background: #11212caa; backdrop-filter: blur(20px); }
+.dashboard-hero-grid { display: grid; grid-template-columns: minmax(0,2fr) minmax(210px,.85fr); gap: 14px; }
+.dashboard-hero-grid .hero { min-height: 230px; background: radial-gradient(ellipse at 100% 100%,#9c5e304d,transparent 48%),radial-gradient(ellipse at 10% 0%,#28584f,transparent 55%),linear-gradient(120deg,#163c37,#142934 65%,#262b31); border: 1px solid #426052; }
+.dashboard-hero-grid .hero:before { opacity: .3; mask-image: linear-gradient(90deg,transparent,#000); }
+.hero-copy { max-width: 580px; }
+.hero h2 { font-size: clamp(30px,3.2vw,45px); }
+.jarvis-tile { position: relative; overflow: hidden; border: 1px solid #34615b; border-radius: 16px; background: radial-gradient(ellipse at 50% 40%,#1d5e50 0%,#153c38 32%,#142b35 70%); padding: 15px 17px; display: flex; flex-direction: column; justify-content: space-between; }
+.jarvis-tile:before { content: ''; position: absolute; inset: 0; pointer-events: none; background-image: linear-gradient(#88d9c00c 1px,transparent 1px),linear-gradient(90deg,#88d9c00c 1px,transparent 1px); background-size: 19px 19px; }
+.jarvis-tile-top, .jarvis-tile-bottom { display: flex; align-items: center; justify-content: space-between; position: relative; }
+.jarvis-tile-top i { width: 7px; height: 7px; border-radius: 50%; background: #6af6b9; box-shadow: 0 0 12px #6af6b9; }
+.tile-orb { display: grid; place-items: center; min-height: 90px; }
+.tile-orb .core-orb { width: 133px; }
+.jarvis-tile-bottom h2 { color: #d9fff0; letter-spacing: .1em; font-size: 19px; }
+.jarvis-tile-bottom p { font-size: 12px; }
+.tile-arrow { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; color: #8cf5c8; border: 1px solid #3c725b; background: #214b39; }
+.metric { position: relative; overflow: hidden; }
+.metric.m0 { background: linear-gradient(135deg,#1a3345,#152632); border-color: #304b5e; }
+.metric.m1 { background: linear-gradient(135deg,#352c30,#242431); border-color: #514039; }
+.metric.m1 .metric-top svg { color: #f0ad71; }
+.metric.m2 { background: linear-gradient(135deg,#193c3a,#172b34); border-color: #315b50; }
+.metric.m3 { background: radial-gradient(ellipse at 100% 0%,#286146,#17372e 65%); border-color: #387252; }
+.panel { background: linear-gradient(145deg,#182c3b,#12212d); border-color: #2d4354; }
+.growth { background: radial-gradient(ellipse at 100% 0%,#18413a55,transparent 55%),linear-gradient(145deg,#182d3b,#12222e); }
+.strategy { background: radial-gradient(ellipse at 100% 0%,#244d3955,transparent 60%),linear-gradient(145deg,#192f38,#14232d); }
+.integration-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.integration-panel { margin-top: 14px; }
+.integration-panel h2 { margin: 8px 0; }
+.integration-panel p { margin: 10px 0; }
+.integration-panel small { color: var(--muted); overflow-wrap: anywhere; }
+.integration-icon { width: 38px; height: 38px; display: grid; place-items: center; border-radius: 11px; color: #6ef1bf; background: #21483c; }
+.integration-icon.amber { color: #f9b978; background: #483426; }
+.account-settings, .actual-form { display: flex; gap: 12px; align-items: center; justify-content: space-between; }
+.actual-form { flex-wrap: wrap; justify-content: flex-start; padding: 12px 0; }
+.actual-form label { display: grid; gap: 5px; color: var(--muted); font-size: 13px; }
+.actual-metrics { grid-template-columns: repeat(3,1fr); }
+@media(max-width: 680px) { .dashboard-hero-grid, .integration-grid { grid-template-columns: 1fr; } .jarvis-tile { min-height: 130px; } .tile-orb { position: absolute; right: 8px; top: 12px; } .tile-orb .core-orb { width: 100px; } .jarvis-tile-bottom { padding-top: 20px; } .actual-metrics { grid-template-columns: 1fr; } .account-settings { align-items: flex-start; } }
+

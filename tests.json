@@ -1,0 +1,96 @@
+[
+  {
+    "name": "Research a virtual business",
+    "sanity": true,
+    "viewport": "desktop",
+    "covers": [
+      "budget",
+      "live research",
+      "AI strategy",
+      "sources",
+      "opportunity comparison",
+      "research failure"
+    ],
+    "description": "Start a simulation and inspect the resulting strategy and evidence.",
+    "steps": [
+      "Open Start AI Business and choose $50",
+      "Research and start",
+      "Inspect opportunities and research sources",
+      "If research fails, retry from the unchanged simulation"
+    ],
+    "expected": "A successful run displays a budget-compliant strategy, alternatives and source links. Failure preserves the current run and offers retry."
+  },
+  {
+    "name": "Record and retain virtual transactions",
+    "viewport": "mobile",
+    "covers": [
+      "virtual ledger",
+      "balance chart",
+      "profit loss",
+      "local persistence",
+      "validation"
+    ],
+    "description": "Verify the mobile ledger updates and persists virtual activity.",
+    "steps": [
+      "Open Money tracker",
+      "Add a spending transaction of 5 with a description",
+      "Add revenue of 12",
+      "Refresh and return to Money tracker",
+      "Attempt spending beyond the available balance"
+    ],
+    "expected": "Transactions persist, balance and net results reflect entries, and excessive spending is rejected."
+  },
+  {
+    "name": "Review execution and approval",
+    "viewport": "desktop",
+    "covers": [
+      "execution checklist",
+      "human approval",
+      "assistant review",
+      "assistant failure",
+      "device links"
+    ],
+    "description": "Verify human control and assistant workflows.",
+    "steps": [
+      "Open Execution plan and check a step",
+      "Review action and approve a publication",
+      "Open JARVIS assistant and ask for a review",
+      "Inspect quick launch links"
+    ],
+    "expected": "Checklist and approval are recorded without publishing. JARVIS returns a response or a retryable error and device links are available."
+  },
+  {
+    "name": "Cloud workspace access",
+    "viewport": "desktop",
+    "covers": [
+      "authentication",
+      "cloud state read write",
+      "settings"
+    ],
+    "description": "Verify optional signed-in persistence and access boundaries.",
+    "steps": [
+      "Open Settings and sign in",
+      "Record a virtual transaction",
+      "Reload the workspace",
+      "Sign out"
+    ],
+    "expected": "The signed-in workspace restores saved state. Signed-out users can use local simulation without cloud access."
+  },
+  {
+    "name": "Navigate the command dashboard",
+    "viewport": "desktop",
+    "covers": [
+      "reference dashboard",
+      "workspace search",
+      "dashboard controls"
+    ],
+    "description": "Verify the compact dashboard presents real simulation data and working navigation.",
+    "steps": [
+      "Open Overview",
+      "Switch command tabs to Business and Staff",
+      "Open AI staff",
+      "Search workspace for Money tracker and open it"
+    ],
+    "expected": "The dashboard shows virtual capital and budget usage, command tabs update, and search opens the ledger."
+  }
+]

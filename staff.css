@@ -1,0 +1,28 @@
+/* Generated using AppDeploy UI skill */
+.staff-banner { border: 1px solid #3a6a58; border-radius: 17px; padding: 22px; display: flex; gap: 16px; justify-content: space-between; align-items: center; background: radial-gradient(ellipse at 100% 0%,#24634e,transparent 55%),linear-gradient(115deg,#193b33,#152a36); }
+.staff-banner h2 { font-size: clamp(26px,3vw,38px); letter-spacing: -.05em; margin: 9px 0; }
+.staff-banner p { max-width: 600px; }
+.staff-banner button { flex-shrink: 0; }
+.staff-cards { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 12px; }
+.staff-card { position: relative; background: linear-gradient(145deg,var(--tint),#142431 85%); border: 1px solid var(--edge); border-radius: 14px; padding: 16px; }
+.staff-card.mint { --tint:#20483d; --edge:#356854; --accent:#76e7b5; }
+.staff-card.blue { --tint:#233e58; --edge:#365875; --accent:#88c8ff; }
+.staff-card.gold { --tint:#49382d; --edge:#68513c; --accent:#f4bd7b; }
+.staff-card.violet { --tint:#393552; --edge:#524b72; --accent:#bbaaff; }
+.staff-icon { display: grid; place-items: center; width: 39px; height: 39px; border-radius: 12px; color: var(--accent); background: #ffffff12; border: 1px solid #ffffff18; }
+.staff-number { position: absolute; top: 17px; right: 16px; color: var(--accent); font-size: 11px; letter-spacing: .12em; }
+.staff-card h2 { font-size: 17px; margin: 12px 0 5px; }
+.staff-card p { font-size: 13px; min-height: 40px; }
+.staff-card small { display: flex; gap: 7px; align-items: center; color: var(--accent); margin-top: 12px; }
+.staff-card small i { width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.staff-config label:not(.check-row) { display: grid; gap: 6px; margin: 12px 0; color: var(--muted); font-size: 13px; }
+.staff-config textarea { background: #0c1823; color: #e5edf3; border: 1px solid #304353; border-radius: 8px; padding: 10px; resize: vertical; min-height: 70px; font: inherit; }
+.staff-task, .staff-report { border-top: 1px solid var(--border); padding: 14px 0; }
+.staff-task p { margin: 5px 0; }
+.staff-report summary { cursor: pointer; color: #9debc9; font-weight: 600; }
+.staff-signin { display: grid; gap: 10px; justify-items: start; }
+@media(max-width: 1050px) { .staff-cards { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 600px) { .staff-banner { align-items: flex-start; flex-direction: column; } .staff-cards { grid-template-columns: 1fr 1fr; gap: 8px; } .staff-card { padding: 11px; } }
+
+.staff-shortcut { display: inline-flex; align-items: center; gap: 8px; margin-top: 12px; background: #18352d; border: 1px solid #365c49; color: #91edbf; padding: 9px 12px; border-radius: 9px; font-weight: 650; font-size: 13px; }
+

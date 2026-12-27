@@ -1,0 +1,8 @@
+[
+  {
+    "name": "daily-staff-research",
+    "cron": "0 * * * *",
+    "handler": "staffSchedule",
+    "timezone": "UTC"
+  }
+]
